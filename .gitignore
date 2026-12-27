@@ -6,6 +6,11 @@ __pycache__/
 env/
 venv/
 
+# Model caches & backups (large binary files)
+.ddi_cache/
+.backup_before_refactor/
+*.pkl
+
 # System & IDE
 .vscode/
 .idea/
